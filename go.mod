@@ -2,7 +2,7 @@ module bin-pub-crypt
 
 go 1.25.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require github.com/go-compile/rome v1.0.1
 
